@@ -1,5 +1,5 @@
 # Our Color Scheme
-[Click Here](_Color Scheme:_ https://www.nordtheme.com/)
+[Click Here](https://www.nordtheme.com/)
 
 
 ##### Day 1: Saturday, June 5, 2021
