@@ -1,4 +1,4 @@
-# Day 1: Saturday, June 5, 2021
+#### Day 1: Saturday, June 5, 2021
 
 ## Header Part
 
@@ -8,7 +8,7 @@
 
 ***
 
-# Day 2: Sunday, June 6, 2021
+#### Day 2: Sunday, June 6, 2021
 
 ## Team Member's Grid
 
