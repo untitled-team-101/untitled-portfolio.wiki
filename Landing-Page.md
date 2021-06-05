@@ -6,6 +6,8 @@
 
 ## Team Section
 
+***
+
 # Day 2: Sunday, June 6, 2021
 
 ## Team Member's Grid
