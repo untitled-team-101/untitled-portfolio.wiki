@@ -3,8 +3,9 @@
 ## Header Part
 
 ## Jumbotron
+## Footer
 
-## Team Section
+
 
 ***
 
@@ -13,5 +14,4 @@
 ## Team Member's Grid
 
 ## Container
-
-## Footer
+## Team Section
