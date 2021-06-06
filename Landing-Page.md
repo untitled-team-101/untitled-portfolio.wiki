@@ -21,3 +21,4 @@ _w3schools:_ https://www.w3schools.com/css/css_grid_container.asp
 
 ## Container
 ## Team Section
+### svg images downloaded from [iconmonstr](https://iconmonstr.com/)
